@@ -10,7 +10,7 @@ import java.util.List;
 
 import mx.edu.uth.appchida.dto.Trayecto;
 import mx.edu.uth.appchida.dto.TrayectoResponse;
-import mx.edu.uth.appchida.ws.WebApiAdapter;
+import mx.edu.uth.appchida.ws.ApiClient;
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
@@ -38,7 +38,7 @@ public class ListaTrayectoActivity extends AppCompatActivity {
     }
 
     private void consultarTrayectos(String usuario) {
-        WebApiAdapter.getApiService().consultarTrayectos(usuario)
+        ApiClient.getService().consultarTrayectos(usuario)
                 .enqueue(new Callback<TrayectoResponse>() {
                     @Override
                     public void onResponse(Call<TrayectoResponse> call,

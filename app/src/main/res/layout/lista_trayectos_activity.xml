@@ -7,10 +7,46 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:padding="16dp"
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp"
         android:text="@string/mis_trayectos"
         android:textSize="22sp"
         android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp">
+
+        <EditText
+            android:id="@+id/etBuscarTrayecto"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:background="?android:attr/editTextBackground"
+            android:drawableStart="@android:drawable/ic_menu_search"
+            android:drawablePadding="8dp"
+            android:hint="@string/buscar_trayecto"
+            android:inputType="text"
+            android:maxLines="1"
+            android:paddingHorizontal="12dp" />
+
+        <ImageButton
+            android:id="@+id/btnOrdenarTrayectos"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/ordenar_trayectos"
+            android:src="@android:drawable/ic_menu_sort_by_size"
+            android:tint="?attr/colorOnSurface" />
+    </LinearLayout>
 
     <ProgressBar
         android:id="@+id/progress"
